@@ -170,7 +170,7 @@ const About = () => {
             <hr />
 
             <section className="companies-section">
-                <h3 className="section-title">Companies I've worked with</h3>
+                <h3 className="section-title">I've worked at</h3>
                 <div className="companies-grid">
                     <a className="company-logo" href="https://cracktech.com.bd/" target="_blank" rel="noopener noreferrer"><img src={cracktechLogo} alt="Cracktech" className="is-ink" /></a>
                     <a className="company-logo" href="https://ezwage.com/bangladesh/" target="_blank" rel="noopener noreferrer"><img src={ezwageLogo} alt="EZ Wage" /></a>
@@ -187,7 +187,7 @@ const About = () => {
             <hr />
 
             <section className="testimonials-section">
-                <h3 className="section-title">People I've worked with</h3>
+                <h3 className="section-title">I've worked with</h3>
                 <div className="testimonial-card">
                     <div className="testimonial-content">
                         <p className="testimonial-text">
