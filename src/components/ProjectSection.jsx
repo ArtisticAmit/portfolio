@@ -1,7 +1,6 @@
 import { useNavigate } from 'react-router-dom'
 import './ProjectSection.css'
 import liveMcqIcon from '../assets/work/project_icon/livemcq_icon.svg'
-import cracktechIcon from '../assets/about/company/cracktech.svg'
 // TODO: replace with Fordo's real app icon
 import fordoIcon from '../assets/work/project_icon/fordo.svg'
 
@@ -17,10 +16,7 @@ const projects = [
     {
         title: 'Tasker',
         description: 'Task management service that keeps a team’s work in one place',
-        icon: cracktechIcon,
-        // Tall one-color logo mark: fit it whole, and lift it to light ink in dark mode.
-        iconFit: 'contain',
-        iconInk: true,
+        icon: '/case-studies/tasker/icon.svg',
         slug: 'tasker'
     },
     {

@@ -7,7 +7,6 @@ import {
 } from '../components/infographics/LiveDesignKitInfographics'
 import liveDesignKitIcon from '../assets/work/project_icon/live_design_kit.svg'
 import liveMcqIcon from '../assets/work/project_icon/livemcq_icon.svg'
-import cracktechIcon from '../assets/about/company/cracktech.svg'
 import fordoIcon from '../assets/work/project_icon/fordo.svg'
 import ezwageIcon from '../assets/work/project_icon/ezwage.svg'
 
@@ -622,8 +621,8 @@ const projectData = {
     },
     'tasker': {
         title: 'Tasker',
-        // Header in the Cracktech mark's navy, with the mark as a watermark.
-        headerBanner: { color: '#1F1A43', watermark: cracktechIcon },
+        // Header in the Tasker icon's indigo, with the icon as a watermark.
+        headerBanner: { color: '#1F0F99', watermark: '/case-studies/tasker/icon.svg' },
         eyebrow: 'Product Design · Case Study',
         thesis: 'A task management service that helps a team plan, assign and track its work in one place.',
         // TODO: confirm exact role title
